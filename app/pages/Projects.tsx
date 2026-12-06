@@ -15,7 +15,7 @@ const slideVariants = {
 const spring = { type: "spring" as const, stiffness: 210, damping: 27, mass: 0.8 };
 
 const Projects = () => {
-  const [[page, direction], setPage] = useState<[number, number]>([0, 0]);
+  const [[page, direction], setPage] = useState<[number, number]>([ProjectLinks.length - 1, 0]);
   const projectIndex = wrap(0, ProjectLinks.length, page);
   const paginate = (newDirection: 1 | -1) => setPage(([current]) => [current + newDirection, newDirection]);
 
@@ -23,7 +23,7 @@ const Projects = () => {
     <section id="projects" className="flex min-h-screen flex-col justify-center gap-8 overflow-hidden px-4 py-20 sm:px-12 lg:px-24 xl:px-30">
       <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 0.5, ease: "easeOut" }} viewport={{ once: true }} className="flex items-end justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-bold text-purple-300 [text-shadow:0_0_20px_rgba(168,85,247,0.65),0_0_32px_rgba(34,211,238,0.35)] lg:text-4xl">Projects</h1>
+          <h1 className="text-3xl font-bold text-purple-300 [text-shadow:0_0_20px_rgba(168,85,247,0.65),0_0_32px_rgba(34,211,238,0.35)] lg:text-4xl">Projects______</h1>
         </div>
         <p className="hidden text-sm text-white/45 sm:block">Drag or use the arrows to explore</p>
       </motion.div>

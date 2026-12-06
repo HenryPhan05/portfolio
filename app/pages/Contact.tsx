@@ -7,12 +7,15 @@ import { OrbitProgress } from "react-loading-indicators";
 const contactSchema = z.object({
   name: z
   .string()
+  .trim()
   .min(2, "Name must be at least 2 character")
   .max(100, "Name must be less than 100 character!"),
   email: z
   .string()
-  .email("Incorrect email! Please try again!"),
-  message : z.string()
+  .trim()
+  .email("Incorrect email! Please try again!")
+  .max(254, "Email is too long!"),
+  message : z.string().trim().min(1, "Please enter a message!").max(5000, "Message is too long!")
 })
 type ContactForm = z.infer<typeof contactSchema>;
 
@@ -131,6 +134,8 @@ const Contact =() =>{
   const onSubmit = async(data: ContactForm) =>{
     try{
       setLoading(true);
+      setShowError(false);
+      setShowSuccess(false);
       const res = await fetch("/api/contact",{
         method: "POST",
         headers:{
@@ -140,12 +145,13 @@ const Contact =() =>{
       });
       if(!res.ok){
         setShowError(true);
+        return;
       }
       setShowSuccess(true);
       reset();
     }
-    catch(error){
-      
+    catch{
+      setShowError(true);
     }
     finally{
       setLoading(false);
@@ -177,16 +183,7 @@ const Contact =() =>{
           ease:"easeOut",
         }}
         viewport={{once:true}}
-        className="
-        left-0
-      text-2xl lg:text-4xl font-bold text-purple-300
-    [text-shadow:
-    0_0_20px_rgba(168,85,247,0.8),
-    0_0_10px_rgba(168,85,247,0.7),
-    0_0_20px_rgba(34,211,238,0.6),
-    0_0_40px_rgba(34,211,238,0.5)
-  
-      "
+        className="left-0 text-2xl font-bold text-purple-300 [text-shadow:0_0_20px_rgba(168,85,247,0.65),0_0_32px_rgba(34,211,238,0.35)] lg:text-4xl"
       >
         Contact Me______
       </motion.h1>

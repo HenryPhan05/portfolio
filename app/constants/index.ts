@@ -13,10 +13,12 @@ import { ProjectProps } from "./type";
   import { RiExternalLinkFill } from "react-icons/ri";
   import { FaRegPlayCircle } from "react-icons/fa";
   import { FaFigma } from "react-icons/fa";
+
   import EvolvraImage from "@/public/projectImages/Evolvra.png"
   import FitmonkeyImage from "@/public/projectImages/fitMonkey.png"
   import KnowlyImage from "@/public/projectImages/Knowly.png"
   import PortfolioImage from "@/public/projectImages/portfolio.png"
+  import PhishFinderImage from "@/public/projectImages/PhishFinder.png"
   import SmartServiceImage from "@/public/projectImages/smartRequestServiceSystem.png"
 export const navLinks : Navigation[] =[
   {
@@ -207,7 +209,7 @@ export const ProjectLinks: ProjectProps[] =[
   {
     id:5,
     name:"Smart Request Service System",
-    period:"Jun 2026 - Present",
+    period:"Jun 2026 - Oct 2026",
     description:"A voice-driven service request system with AI routing, safety escalation, and a staff dashboard for tracking requests.",
     tools:[
       "Python",
@@ -234,5 +236,36 @@ export const ProjectLinks: ProjectProps[] =[
       },
     ],
     image:SmartServiceImage,
+  },
+  {
+    id:6,
+    name:"PhishFinder",
+    period:"Jul 2026 - Present",
+    description:"A full-stack phishing awareness platform that analyzes suspicious content using BERT, threat intelligence, OCR, and local detection rules.",
+    tools:[
+      "TypeScript",
+      "React",
+      "Vite",
+      "Express",
+      "Prisma",
+      "MySQL",
+      "Python",
+      "Flask",
+      "BERT",
+      "Zod",
+    ],
+    icons:[
+      {
+        nameIcon:"Github",
+        icon:FiGithub,
+        link:"https://github.com/LayomiG/PhishFinder",
+      },
+      {
+        nameIcon: "Demo",
+        icon: RiExternalLinkFill,
+        link: "https://introducingpagecapstone-orpin.vercel.app/"
+      },
+    ],
+    image:PhishFinderImage,
   }
 ]

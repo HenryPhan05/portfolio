@@ -17,8 +17,8 @@ const About =() =>{
   }
   const handleDownload =() =>{
     const link = document.createElement('a');
-    link.href="documents/HenryPhan_Resume.pdf";
-    link.download = "HenryPhan_Resume.pdf";
+    link.href="documents/HenryPhan_Resume.docx";
+    link.download = "HenryPhan_Resume.docx";
     link.click();
   }
   return(
@@ -40,13 +40,7 @@ const About =() =>{
     ease:"easeOut",
   }}
   viewport={{once:true}}
-  className="text-2xl lg:text-4xl font-bold text-purple-300
-  [text-shadow:
-    0_0_20px_rgba(168,85,247,0.8),
-    0_0_10px_rgba(168,85,247,0.7),
-    0_0_20px_rgba(34,211,238,0.6),
-    0_0_40px_rgba(34,211,238,0.5)
-  ]"
+  className="text-2xl font-bold text-purple-300 [text-shadow:0_0_20px_rgba(168,85,247,0.65),0_0_32px_rgba(34,211,238,0.35)] lg:text-4xl"
 >
   About Me______ 
 </motion.h1>

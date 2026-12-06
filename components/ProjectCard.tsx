@@ -2,7 +2,7 @@ import Image from "next/image";
 import { ProjectProps } from "@/app/constants/type";
 import { FaCss3Alt, FaFigma, FaFire, FaReact } from "react-icons/fa";
 import { RiNextjsFill, RiTeamFill, RiTailwindCssFill } from "react-icons/ri";
-import { SiExpo, SiFramer, SiSupabase, SiTypescript, SiZod } from "react-icons/si";
+import { SiExpo, SiExpress, SiFlask, SiFramer, SiHuggingface, SiMysql, SiPrisma, SiSupabase, SiTypescript, SiVite, SiZod } from "react-icons/si";
 import { SiPython, SiJavascript, SiHtml5, SiRaspberrypi, SiOpenai } from "react-icons/si";
 import { VscAzure } from "react-icons/vsc";
 import { TbCloudComputing, TbMicrophone, TbVolume, TbCalendar } from "react-icons/tb";
@@ -17,6 +17,7 @@ const toolIcons: Record<string, IconType> = {
   TypeScript: SiTypescript, React: FaReact, "React Native": TbDeviceMobileCode,
   Tailwind: RiTailwindCssFill, "Next.js": RiNextjsFill, Supabase: SiSupabase,
   Firebase: FaFire, Expo: SiExpo, Zod: SiZod, Figma: FaFigma, TeamWork: RiTeamFill,
+  Vite: SiVite, Express: SiExpress, Prisma: SiPrisma, MySQL: SiMysql, Flask: SiFlask, BERT: SiHuggingface,
   Design: FaCss3Alt, "Creative Thinking": TbBulb, "Open Food Facts API": TbApi,
   "ExerciseDB API": TbApi, "Reponsive Design": TbDeviceMobileCode, Motion: SiFramer,
 };
@@ -29,7 +30,7 @@ const ProjectCard = ({ image, name, description, tools, icons, period, preview =
   return (
     <article className="group relative flex w-[min(82vw,430px)] flex-col overflow-hidden rounded-[28px] border border-white/10 bg-[#09070f]/90 shadow-[0_24px_80px_rgba(0,0,0,0.55),0_0_40px_rgba(126,34,206,0.13)] backdrop-blur-xl transition-colors duration-300 hover:border-purple-400/40">
       <div className="relative m-2.5 aspect-[16/9] overflow-hidden rounded-[20px] bg-white/5">
-        <Image src={image} alt={`${name} project preview`} fill sizes="(max-width: 640px) 82vw, 430px" priority={name === "Fit Monkey"} className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]" />
+        <Image src={image} alt={`${name} project preview`} fill sizes="(max-width: 640px) 82vw, 430px" priority={!preview} className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#09070f]/50 via-transparent to-transparent" />
       </div>
 

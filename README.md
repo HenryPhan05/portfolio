@@ -3,6 +3,8 @@
 A modern, interactive portfolio website showcasing my projects, skills, and experience as a developer.  
 Built with a focus on **smooth user experience**, **clean UI**, and **performance**.
 
+![Personal Portfolio preview](./public/projectImages/portfolio.png)
+
 ---
 
 ## ✨ Overview
@@ -19,7 +21,7 @@ It also includes an animated handwritten brand mark, a matching SVG favicon, and
 - **Animations:** Motion (Framer Motion)  
 - **Smooth Scroll:** Lenis  
 - **Forms:** React Hook Form + Zod  
-- **Email Service:** Resend  
+- **Email Service:** Brevo  
 - **Icons:** React Icons  
 
 ---
@@ -46,7 +48,7 @@ It also includes an animated handwritten brand mark, a matching SVG favicon, and
 - lenis
 - react-hook-form
 - zod
-- resend
+- Brevo Transactional Email API
 - react-icons
 
 ---
